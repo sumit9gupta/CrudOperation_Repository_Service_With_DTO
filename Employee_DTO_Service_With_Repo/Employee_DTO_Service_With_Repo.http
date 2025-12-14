@@ -1,0 +1,6 @@
+@Employee_DTO_Service_With_Repo_HostAddress = http://localhost:5278
+
+GET {{Employee_DTO_Service_With_Repo_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
